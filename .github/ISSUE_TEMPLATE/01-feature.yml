@@ -1,0 +1,77 @@
+name: "🚀 Feature Request"
+description: "Solicitar uma nova funcionalidade ou melhoria"
+title: "[Feature]: "
+labels: ["feature", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por sugerir uma melhoria! Preencha os campos abaixo para nos ajudar a entender a necessidade.
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição da feature
+      description: Descreva de forma clara e objetiva a funcionalidade desejada.
+      placeholder: "Ex: Adicionar filtro por data no relatório mensal de clientes."
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivacao
+    attributes:
+      label: Motivação / Problema atual
+      description: Por que essa feature é necessária? Qual problema ela resolve?
+      placeholder: "Ex: Hoje o relatório retorna todos os registros e não é possível filtrar por período, o que dificulta a análise mensal."
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento-esperado
+    attributes:
+      label: Comportamento esperado
+      description: Como a funcionalidade deve funcionar do ponto de vista do usuário?
+      placeholder: "Ex: O usuário seleciona data inicial e final, e o relatório exibe apenas os registros do período."
+    validations:
+      required: true
+
+  - type: input
+    id: repo-alvo
+    attributes:
+      label: Repositório(s) impactado(s)
+      description: Em qual(is) repo(s) essa feature será implementada?
+      placeholder: "Ex: backend, frontend"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: Prioridade sugerida
+      description: Qual a urgência dessa feature?
+      options:
+        - "Alta — bloqueia entregas ou é crítica para o negócio"
+        - "Média — importante mas não urgente"
+        - "Baixa — melhoria incremental (nice to have)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexto-adicional
+    attributes:
+      label: Contexto adicional
+      description: Screenshots, mockups, links de referência ou qualquer informação extra.
+      placeholder: "Cole imagens, links ou notas adicionais aqui."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Confirme antes de enviar.
+      options:
+        - label: Verifiquei que não existe uma issue duplicada para esta feature.
+          required: true
+        - label: Esta feature está alinhada com o escopo do projeto.
+          required: false

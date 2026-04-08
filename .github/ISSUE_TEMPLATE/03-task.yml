@@ -1,0 +1,83 @@
+name: "📋 Task"
+description: "Criar uma task de trabalho (refatoração, infraestrutura, documentação, etc.)"
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este template para tasks que não são features novas nem bugs — como refatorações, melhorias de infraestrutura, atualizações de documentação, débitos técnicos, etc.
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição da task
+      description: O que precisa ser feito?
+      placeholder: "Ex: Migrar variáveis de ambiente do backend para usar AWS Secrets Manager."
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivacao
+    attributes:
+      label: Motivação / Contexto
+      description: Por que essa task é necessária agora?
+      placeholder: "Ex: Atualmente as credenciais estão hardcoded no .env do servidor, o que é um risco de segurança."
+    validations:
+      required: true
+
+  - type: textarea
+    id: criterios-aceite
+    attributes:
+      label: Critérios de aceite
+      description: Como saberemos que a task foi concluída com sucesso?
+      placeholder: |
+        - Todas as variáveis sensíveis lidas via Secrets Manager
+        - Variáveis de ambiente não-sensíveis mantidas no .env
+        - Documentação do setup atualizada
+    validations:
+      required: true
+
+  - type: input
+    id: repo-alvo
+    attributes:
+      label: Repositório(s) impactado(s)
+      description: Em qual(is) repo(s) essa task será realizada?
+      placeholder: "Ex: backend, frontend, infrastructure"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo-task
+    attributes:
+      label: Tipo de task
+      description: Qual a natureza desta task?
+      options:
+        - Refatoração
+        - Infraestrutura / DevOps
+        - Documentação
+        - Débito técnico
+        - Pesquisa / Investigação
+        - Outro
+    validations:
+      required: true
+
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: Prioridade sugerida
+      description: Qual a urgência?
+      options:
+        - "Alta — bloqueia entregas ou é crítica"
+        - "Média — importante mas não urgente"
+        - "Baixa — melhoria incremental"
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexto-adicional
+    attributes:
+      label: Contexto adicional
+      description: Links, referências, notas ou qualquer informação extra.
+    validations:
+      required: false
