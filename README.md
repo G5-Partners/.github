@@ -1,4 +1,4 @@
-# Overview
+# Visão Geral
 
 Este repositório existe para compartilhar templates e configurações do GitHub com os demais repositórios da organização [`G5 Partners`](https://github.com/G5-Partners).
 

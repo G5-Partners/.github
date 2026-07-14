@@ -1,98 +1,98 @@
-## Description
+## Descrição
 
-<!-- What was done and why. Focus on business context, not just the code.
-     The reviewer doesn't share the same context as you — help them understand the motivation. -->
-
-
-## Motivation / Context
-
-<!-- Why is this change needed? What problem does it solve?
-     If relevant, briefly explain the previous scenario vs. the new behavior. -->
+<!-- O que foi feito e por quê. Foque no contexto de negócio, não apenas no código.
+     O reviewer não tem o mesmo contexto que você — ajude-o a entender a motivação. -->
 
 
-## Related issue
+## Motivação / Contexto
 
-<!-- Reference the issue using cross-repo syntax.
-     This creates an automatic cross-link on GitHub. -->
-
-Resolves org/repo#___
-
-## Type of change
-
-<!-- Select one. If multiple apply, pick the dominant one and mention the others in the description. -->
-
-- [ ] Feature (new functionality)
-- [ ] Bugfix (non-urgent fix)
-- [ ] Hotfix (urgent production fix)
-- [ ] Refactor (no behavior change)
-- [ ] Documentation
-- [ ] Infrastructure / CI
-- [ ] Other: _________
-
-## Impact scope
-
-- [ ] This repository only
-- [ ] Requires a complementary change in another repo
-  - [ ] Companion PR: <!-- paste the PR link from the other repo -->
-
-<!-- This section prevents partial merges that break functionality.
-     If the task involves backend + frontend, both PRs must be linked here. -->
-
-## Database changes
-
-<!-- Skip this section if the PR doesn't touch the database. -->
-
-- [ ] Migration script included
-- [ ] Schema change is backwards compatible
-- [ ] Affects production data (requires extra attention on deploy)
-- [ ] Foreign keys / constraints reviewed across environments
-
-<!-- Mention any data migration steps, manual interventions required,
-     or order-of-deploy considerations. -->
+<!-- Por que essa mudança é necessária? Qual problema resolve?
+     Se relevante, explique brevemente o cenário anterior vs. o novo comportamento. -->
 
 
-## Risk & Rollback
+## Issue relacionada
 
-<!-- What happens if this breaks in production? -->
+<!-- Referenciar a issue usando a sintaxe cross-repo.
+     Isso cria o link cruzado automático no GitHub. -->
 
-**Risk level:** Low / Medium / High
+Resolve org/repo#___
 
-**Rollback plan:**
-<!-- Can this be reverted with a simple `git revert`?
-     Does it require reverting a migration, restoring data, or changing a config?
-     If a hotfix, describe how to disable the change quickly (feature flag, config toggle, etc.). -->
+## Tipo de mudança
+
+<!-- Selecione um. Se mais de um se aplicar, escolha o predominante e mencione os demais na descrição. -->
+
+- [ ] Feature (nova funcionalidade)
+- [ ] Bugfix (correção não urgente)
+- [ ] Hotfix (correção urgente em produção)
+- [ ] Refatoração (sem mudança de comportamento)
+- [ ] Documentação
+- [ ] Infraestrutura / CI
+- [ ] Outro: _________
+
+## Escopo de impacto
+
+- [ ] Apenas este repositório
+- [ ] Requer mudança complementar em outro repo
+  - [ ] PR complementar: <!-- cole o link do PR no outro repo -->
+
+<!-- Essa seção evita merges parciais que quebram funcionalidade.
+     Se a task envolve backend + frontend, ambos os PRs devem ser linkados aqui. -->
+
+## Mudanças no banco de dados
+
+<!-- Pule esta seção se o PR não altera o banco de dados. -->
+
+- [ ] Script de migration incluído
+- [ ] Mudança de schema é retrocompatível
+- [ ] Afeta dados de produção (requer atenção extra no deploy)
+- [ ] Foreign keys / constraints revisadas em todos os ambientes
+
+<!-- Descreva os passos de migração de dados, intervenções manuais necessárias
+     ou considerações sobre a ordem de deploy. -->
 
 
-## How to test
+## Risco & Rollback
 
-<!-- Objective steps for the reviewer to validate the change.
-     Be specific: which endpoint to call, which screen to access, what data to use.
-     Don't just write "run the tests" — detail the scenario. -->
+<!-- O que acontece se isso quebrar em produção? -->
+
+**Nível de risco:** Baixo / Médio / Alto
+
+**Plano de rollback:**
+<!-- Isso pode ser revertido com um simples `git revert`?
+     Requer reverter uma migration, restaurar dados ou alterar uma config?
+     Se for um hotfix, descreva como desativar a mudança rapidamente (feature flag, toggle de config, etc.). -->
+
+
+## Como testar
+
+<!-- Passos objetivos para o reviewer validar a mudança.
+     Seja específico: qual endpoint chamar, qual tela acessar, quais dados usar.
+     Não escreva apenas "rodar os testes" — detalhe o cenário. -->
 
 1.
 2.
 3.
 
-## Screenshots / Evidence
+## Screenshots / Evidências
 
-<!-- If applicable: prints, GIFs, logs or terminal output.
-     For visual changes (frontend), screenshots are mandatory. -->
+<!-- Se aplicável: prints, GIFs, logs ou saída de terminal.
+     Para mudanças visuais (frontend), screenshots são obrigatórios. -->
 
 
-## Author checklist
+## Checklist do autor
 
-- [ ] I performed a self-review of my own code before requesting review
-- [ ] Code follows the project's standards
-- [ ] Tests have been added or updated
-- [ ] Breaking changes are documented (or N/A)
-- [ ] Commit messages follow the `[Prefix] Description` standard
-- [ ] Branch named according to standard (`type/id-description`)
-- [ ] Documentation updated (if necessary)
-- [ ] GitHub Projects issue moved to "In Review"
+- [ ] Fiz self-review do meu próprio código antes de solicitar revisão
+- [ ] Código segue o padrão do projeto
+- [ ] Testes foram adicionados ou atualizados
+- [ ] Breaking changes documentadas (ou N/A)
+- [ ] Commit messages seguem o padrão de mensagem de commit estabelecido pelo projeto
+- [ ] Branch nomeada conforme padrão (`tipo/id-descricao`)
+- [ ] Documentação atualizada (se necessário)
+- [ ] Issue no GitHub Projects movida para "In Review"
 
-## Notes for the reviewer
+## Observações para o reviewer
 
-<!-- Points of attention, conscious trade-offs, open questions,
-     or technical debt left for later.
-     Indicate where the reviewer should start reading, if there's
-     a main file or method. -->
+<!-- Pontos de atenção, trade-offs conscientes, dúvidas em aberto,
+     ou débitos técnicos que ficaram para depois.
+     Indique por onde o reviewer deveria começar a leitura, se houver
+     um arquivo ou método principal. -->
